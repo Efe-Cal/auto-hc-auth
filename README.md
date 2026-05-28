@@ -76,7 +76,7 @@ sequenceDiagram
 2. In the URL bar, go to `chrome://extensions/`.
 3. In the top-right corner, toggle the **Developer mode** switch on.
 4. In the top-left corner, click **Load unpacked**.
-5. Select the folder containing these files: `C:\Users\efeca\Desktop\auto-hc-auth`.
+5. Select the folder containing these files
 
 ### 2. Prepare Authentication
 1. Make sure you are logged into your primary Gmail account in the active Chrome profile where the extension is running.
@@ -89,3 +89,7 @@ sequenceDiagram
    - A floating pill will appear in the bottom-right corner of the Hack Club page: `Auto Auth Active: Watching Gmail...`.
    - A silent tab will open to Gmail search.
    - Within seconds, the email will arrive, the code will be extracted, the Gmail tab will close, the code will be typed, and the form will be submitted!
+
+
+## Disclaimer
+This project is 100% vibe-coded. Use it at your own risk. I am not responsible for any consequences that may arise from the use of this extension.
